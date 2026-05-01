@@ -1,0 +1,153 @@
+<!DOCTYPE html>
+<html lang="ar" dir="rtl">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>محمدعامرهنيدي  | مهندس مدني انشائي</title>
+  <link href="https://fonts.googleapis.com/css2?family=Cairo:wght@300;400;700&display=swap" rel="stylesheet">
+  <style>
+    *{margin:0;padding:0;box-sizing:border-box;font-family:'Cairo',sans-serif;}
+    body{background:#020617;color:white;overflow-x:hidden;}
+
+    header{position:fixed;width:100%;top:0;background:rgba(2,6,23,0.8);backdrop-filter:blur(10px);display:flex;justify-content:space-between;align-items:center;padding:15px 40px;z-index:1000;}
+    nav a{color:#cbd5f5;margin:0 10px;text-decoration:none;}
+
+    section{padding:100px 20px;max-width:1100px;margin:auto;}
+
+    .hero{height:100vh;display:flex;flex-direction:column;justify-content:center;align-items:center;text-align:center;}
+    .hero h1{font-size:48px;margin-bottom:15px;}
+    .hero span{color:#38bdf8;}
+    .hero p{max-width:600px;color:#cbd5f5;margin-bottom:20px;}
+
+    .btn{padding:12px 25px;border-radius:25px;background:#38bdf8;color:black;border:none;cursor:pointer;}
+
+    .about{text-align:center;}
+    .skills{display:flex;flex-wrap:wrap;gap:10px;justify-content:center;margin-top:20px;}
+    .skill{background:#1e293b;padding:10px 15px;border-radius:20px;}
+
+    .projects{display:grid;grid-template-columns:repeat(auto-fit,minmax(280px,1fr));gap:25px;margin-top:40px;}
+    .project{background:#0f172a;border-radius:20px;overflow:hidden;transition:.4s;}
+    .project img{width:100%;height:180px;object-fit:cover;}
+    .project .content{padding:15px;}
+    .project:hover{transform:translateY(-10px) scale(1.02);}
+
+    .contact{text-align:center;}
+    .contact a{display:inline-block;margin:10px;color:#38bdf8;text-decoration:none;font-size:18px;}
+
+    footer{text-align:center;padding:20px;color:#94a3b8;}
+
+    /* Animation */
+    .fade{opacity:0;transform:translateY(30px);transition:1s;}
+    .fade.show{opacity:1;transform:translateY(0);}
+
+  </style>
+</head>
+<body>
+
+<header>
+  <h3>محمد عامر هنيدي</h3>
+  <nav>
+    <a href="#">الرئيسية</a>
+    <a href="#about">عني</a>
+    <a href="#projects">مشاريعي</a>
+    <a href="#contact">تواصل</a>
+  </nav>
+</header>
+
+<section class="hero">
+  <h1 class="fade">أنا <span>مهندس مدني</span></h1>
+  <p class="fade">أصمم وأبني وأحول الأفكار إلى واقع هندسي متكامل يجمع بين القوة والدقة والجمال.</p>
+  <button class="btn fade">شاهد أعمالي</button>
+</section>
+
+<section id="about" class="about fade">
+  <h2>من أنا</h2>
+  <p>مهندس مدني متخصص في التصميم الإنشائي وحصر الكميات باحدث البرمجيات التي تعمل بتقنيةالبيم . أعمل على تقديم حلول هندسية عملية وفعالة.</p>
+
+  <div class="skills">
+    <div class="skill">AutoCAD</div>
+    <div class="skill">ETABS</div>
+    <div class="skill">Safe</div>
+    <div class="skill">SAP2000</div>
+    <div class="skill">Revit</div>
+    <div class="skill">Enscape</div>
+    <div class="skill">Robot</div>
+    <div class="skill">Idea statica</div>
+  </div>
+</section>
+
+<section id="projects" class="fade">
+  <h2>مشاريعي</h2>
+  <div class="projects">
+
+    <div class="project">
+      <img src="11.png">
+      <div class="content">
+       
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="77.png">
+      <div class="content">
+        <h3>مبنى سكني</h3>
+        <p>فيلا سكنية وحساب الكميات.</p>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="66.png">
+      <div class="content">
+        <h3>مبني سكني/h3>
+        <p>مكتب مسبق الصنع</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<div class="project">
+      <img src="222.png">
+      <div class="content">
+        <h3>فيلا سكنية/h3>
+        <p>تصميم ديكور لفيلا مع ريندر احترافي </p>
+      </div>
+    </div>
+
+    <div class="project">
+      <img src="22.png">
+      <div class="content">
+        <h3>حديقة خضراء/h3>
+        <p>حديقة بمساحات خضراء مع ديكور عصري</p>
+      </div>
+    </div>
+
+  </div>
+</section>
+
+<section id="contact" class="contact fade">
+  <h2>تواصل معي</h2>
+  <a href="alhenedymohamed16">📧 Email</a>
+  <a href="+963982166419">📱 WhatsApp</a>
+  <a href="mohamed al henedy">💼 LinkedIn</a>
+</section>
+
+<footer>
+  <p>© 2026 محمد عامر هنيدي - مهندس مدني</p>
+</footer>
+
+<script>
+  const faders = document.querySelectorAll('.fade');
+  window.addEventListener('scroll', () => {
+    faders.forEach(el => {
+      const top = el.getBoundingClientRect().top;
+      if(top < window.innerHeight - 50){
+        el.classList.add('show');
+      }
+    });
+  });
+</script>
+
+</body>
+</html>
+
